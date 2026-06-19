@@ -1,0 +1,23 @@
+# Kafka
+kafka-python==2.2.15
+
+# Spark
+pyspark==4.0.0
+
+# Data processing
+pandas==2.3.0
+
+# Configuration
+python-dotenv==1.1.0
+
+# Validation
+pydantic==2.11.7
+
+# Delta Lake
+delta-spark==4.0.0
+
+# Dashboard (later)
+streamlit==1.46.0
+
+# Testing
+pytest==8.4.1
